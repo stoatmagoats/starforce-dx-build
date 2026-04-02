@@ -13,12 +13,12 @@ Zone Forums:
 
 ## Credits
 
- *  **[happy man](https://discord.gg/RNmVBkn)** - Textures
- *  **[Jumi](https://twitter.com/JumpKain)** - Translation
- *  **[MegaRockEXE](https://twitter.com/megarock_exe)** - Graphic Design
- *  **[MidniteW](https://twitter.com/MidniteW)** - Sprites, Textures
- *  **[Prof. 9](https://twitter.com/Prof9)** - Planning, Programming, Editing
- *  **[Salad](https://twitter.com/saladdammit)** - Textures
+* **[happy man](https://discord.gg/RNmVBkn)** - Textures
+* **[Jumi](https://twitter.com/JumpKain)** - Translation
+* **[MegaRockEXE](https://twitter.com/megarock_exe)** - Graphic Design
+* **[MidniteW](https://twitter.com/MidniteW)** - Sprites, Textures
+* **[Prof. 9](https://twitter.com/Prof9)** - Planning, Programming, Editing
+* **[Salad](https://twitter.com/saladdammit)** - Textures
 
 ## Setup
 
@@ -34,13 +34,13 @@ for details.
 Place the required third-party tools in the `_tools` folder. See
 `_tools\tools_go_here.txt` for details.
 
- *  **[armips](https://github.com/Kingcom/armips/)** by Kingcom. 
+* **[armips](https://github.com/Kingcom/armips/)** by Kingcom.
     [v0.11.0-140-g87d44e4](https://github.com/Kingcom/armips/tree/87d44e4db7cbdfc99b8808f2c345ffcc3bfd1ecd)
     is used, but any newer version should also work. (v0.11.0 stable does NOT
     work.)
- *  **[Nintendo DS/GBA Compressors](https://www.romhacking.net/utilities/826/)**
+* **[Nintendo DS/GBA Compressors](https://www.romhacking.net/utilities/826/)**
     by CUE. Version 1.4 is used, but any newer version should also work.
- *  **ndstool** from devkitPro. Version 2.1.2 is used, but any newer version
+* **ndstool** from devkitPro. Version 2.1.2 is used, but any newer version
     should also work.
 
 Compatible versions of [PixelPet](https://github.com/Prof9/PixelPet), [TextPet](https://github.com/Prof9/TextPet)
@@ -51,11 +51,19 @@ by brianuuu to modify `.spr.bin` files.
 
 ## Building
 
-Building is only supported on Windows 10 and up.
+### Linux
+
+We've optimized the build pipeline for Arch Linux, utilizing Wine for bridging C# executable tools and fully native Bash portings for the entire `.bat` ecosystem.
+
+Please see [LINUX_BUILD.md](LINUX_BUILD.md) for the complete instructions on compiling this project on a Linux machine.
+
+### Windows (Legacy)
+
+Legacy building is supported on Windows 10 and up.
 
 Run the following command:
 
-```
+```sh
 make
 ```
 

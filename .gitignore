@@ -17,3 +17,21 @@ tools/*.dll
 
 # Shortcuts
 *.lnk
+
+# Native Linux Build Artifacts
+build.log
+test.log
+dummy.bin
+base_1172.txt
+convert.py
+
+# Downloaded Sources
+compressors_src/
+_tools/armips_src/
+Nintendo_DS_Compressors/
+
+# Compiled native binaries and environments
+_tools/*_bin
+_tools/armips
+_tools/ndstool
+_tools/venv/

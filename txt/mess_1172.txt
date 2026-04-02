@@ -1,4 +1,4 @@
-﻿###TextArchive:mess_1172
+###TextArchive:mess_1172
 ###Script:100
 ###Mugshot:TruckNavi
 ###--------
